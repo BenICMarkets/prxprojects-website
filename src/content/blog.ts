@@ -592,6 +592,65 @@ export const blogPosts: BlogPost[] = [
           },
               ],
   },
+  {
+        slug: "cheapest-renovation-quote-expensive",
+        title: "Why the Cheapest Renovation Quote Can Become Expensive",
+        metaDescription:
+                "The lowest renovation quote isn't always the lowest final cost. Here's what a cheap quote often leaves out, and how to compare quotes properly.",
+        excerpt:
+                "A low number on a quote feels like a win until the job is underway. Here's what often sits behind the cheapest quote, and how to spot it before you sign.",
+        date: "2026-12-01",
+        category: "Planning & Advice",
+        coverImage: {
+                src: "/images/gallery/showroom-fitout-hansgrohe-display-pretoria-02.jpg",
+                width: 1408,
+                height: 1056,
+                alt: "Fittings and fixtures on display at a showroom, used to specify a Pretoria renovation project",
+        },
+        body: [
+          {
+                    type: "p",
+                    text: "When three quotes come back for the same renovation and one is noticeably lower, it's tempting to take it as the best deal. Usually it isn't — it's a sign that something in the scope is different, not that the contractor found a cheaper way to do the same job. The gap almost always shows up later, either as an unexpected extra cost or as work that has to be redone.",
+          },
+          { type: "h2", text: "A low total usually means a smaller scope, not a better price" },
+          {
+                    type: "p",
+                    text: "Before comparing numbers, compare what each quote actually includes. Does it cover demolition and removal of rubble, or is that an extra? Does it include making good to surrounding surfaces, or only the work directly asked for? A quote that leaves out steps another contractor included isn't cheaper — it's incomplete, and the missing steps come back as extra costs once the job is underway.",
+          },
+          { type: "h2", text: "Watch for vague allowances on fittings and finishes" },
+          {
+                    type: "p",
+                    text: "A quote that lists \"tiles\" or \"sanitaryware\" as a round number, rather than naming the actual product and price tier, is giving you an allowance, not a confirmed cost. If you choose anything above that allowance once you're standing in a showroom looking at the real options, the difference gets added on top of the original total. Ask what the allowance is actually based on, and ask to see the specific products it covers.",
+          },
+          {
+                    type: "image",
+                    src: "/images/gallery/showroom-fitout-axor-display-pretoria-01.jpg",
+                    width: 1200,
+                    height: 1600,
+                    alt: "Tapware and fittings on display at a showroom, used to confirm exact specifications for a renovation quote",
+          },
+          { type: "h2", text: "What's missing doesn't show up until it's a problem" },
+          {
+                    type: "p",
+                    text: "Some of the biggest cost differences between quotes are in work you can't see once the job is finished — waterproofing specification, the amount of site preparation, how plumbing or electrical rough-ins are done. A quote that's cheaper because it specifies a thinner waterproofing system, or skips proper surface preparation, won't look any different on handover day. The difference shows up months or years later, as a leak or a finish that fails early, and by then it costs far more to fix than it would have to do properly the first time.",
+          },
+          { type: "h2", text: "Supervision is easy to leave off a quote" },
+          {
+                    type: "p",
+                    text: "Consistent, hands-on supervision has a real cost, and it's one of the easiest line items to quietly reduce to bring a total down. A job with less supervision is more likely to have mistakes that go unnoticed until they're expensive to correct — a layout error, a finish applied before it should have been, a trade working to the wrong measurement. Ask directly who is on site day to day and how often, not just who you're speaking to now.",
+          },
+          { type: "h2", text: "Loose terms on variations and payment create their own cost" },
+          {
+                    type: "p",
+                    text: "Once work starts, almost every renovation throws up at least one thing that needs to change — an unexpected structural issue, a decision you make differently once you see the space in progress. A quote with no clear process for pricing and approving variations before the work happens leaves that negotiation for the middle of the project, when you have far less leverage than before you signed anything.",
+          },
+          { type: "h2", text: "How to compare quotes properly" },
+          {
+                    type: "p",
+                    text: "Ask every contractor you're considering to quote against the same written scope, broken down by line item — demolition, rough-ins, waterproofing where relevant, tiling, fittings, finishes, and supervision. That makes it possible to see exactly where one quote differs from another, rather than comparing two totals that were never really pricing the same job.",
+          },
+              ],
+  },
 ];
 
 export function getBlogPost(slug: string) {
