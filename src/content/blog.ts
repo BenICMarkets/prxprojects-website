@@ -651,6 +651,65 @@ export const blogPosts: BlogPost[] = [
           },
               ],
   },
+  {
+        slug: "what-happens-during-bathroom-renovation",
+        title: "What Happens During a Full Bathroom Renovation?",
+        metaDescription:
+                "A stage-by-stage look at what actually happens during a full bathroom renovation in Pretoria — from strip-out through waterproofing, tiling and sign-off.",
+        excerpt:
+                "Once the quote is signed, what actually happens on site? Here's the stage-by-stage sequence of a full bathroom renovation, and what to expect at each one.",
+        date: "2027-01-01",
+        category: "Bathrooms",
+        coverImage: {
+                src: "/images/gallery/bathroom-renovation-glass-shower-freestanding-bath-pretoria-09.jpg",
+                width: 768,
+                height: 1024,
+                alt: "Renovated Pretoria bathroom with a glass-framed shower and freestanding bath",
+        },
+        body: [
+          {
+                    type: "p",
+                    text: "Once a quote is signed, it's natural to want to know what actually happens next. A full bathroom renovation follows a fairly fixed sequence — each stage depends on the one before it, so it can't really be reordered or rushed. Knowing the sequence makes it easier to see where a project stands at any point, rather than only being able to judge progress by how close it looks to finished.",
+          },
+          { type: "h2", text: "Strip-out" },
+          {
+                    type: "p",
+                    text: "The first stage is removing everything being replaced — old tiles, the bath or shower, the vanity, the toilet, and any fittings not being kept. This is usually the noisiest and messiest stage, since it often involves breaking tiles and chasing into walls or floors, and it's worth protecting the rest of the house from dust before it starts rather than after.",
+          },
+          { type: "h2", text: "Rough-in plumbing and electrical" },
+          {
+                    type: "p",
+                    text: "With the room stripped back, plumbing and electrical work happens while walls and floors are still open. This is when pipes get moved if the layout is changing, new points get added for things like a second shower head or underfloor heating, and any old plumbing or wiring that's deteriorated gets picked up. It's also the point where layout decisions need to be final — changing your mind once walls are closed up means opening them again.",
+          },
+          { type: "h2", text: "Waterproofing, and the wait before tiling" },
+          {
+                    type: "p",
+                    text: "Waterproofing goes on once rough-in work is signed off, and it needs to cure properly before tiling starts. This stage doesn't look like much is happening, which is exactly why it's easy to undervalue — but it's the one part of the job you can't inspect again once it's tiled over, so it's worth resisting any pressure to rush past it. Ask what waterproofing system is being used and for the warranty in writing before this stage, not after.",
+          },
+          {
+                    type: "image",
+                    src: "/images/gallery/bathroom-renovation-stone-wall-freestanding-bath-pretoria-07.jpg",
+                    width: 1200,
+                    height: 1600,
+                    alt: "Natural stone feature wall and freestanding bath in a renovated Pretoria bathroom",
+          },
+          { type: "h2", text: "Tiling and grouting" },
+          {
+                    type: "p",
+                    text: "Tiling follows the waterproofing cure time, starting with the floor and working up the walls, or in whatever order suits the layout. Large-format tiles need a flatter surface underneath than smaller ones, which is one reason tile size gets decided early rather than left until this stage. Grouting and sealing the joints comes once the tiles are set, and it's worth checking that sealant is used anywhere tile meets a different surface — around the bath, the basin, or an internal corner.",
+          },
+          { type: "h2", text: "Fittings, fixtures and finishes" },
+          {
+                    type: "p",
+                    text: "With tiling finished, the toilet, basin, taps, shower mixer and any cabinetry go in, followed by mirrors, accessories and final electrical fittings like lights and extractor fans. This stage moves faster than the others and is usually when a bathroom starts looking like the finished room, rather than a construction site.",
+          },
+          { type: "h2", text: "Snagging and sign-off" },
+          {
+                    type: "p",
+                    text: "Before a job is called finished, it's worth walking through with a critical eye — checking that doors and drawers close properly, silicone lines are neat, taps don't drip, and nothing was left unsealed. A written snag list, with an agreed date for those items to be fixed, is a more useful way to close out a renovation than a verbal \"let us know if anything comes up.\"",
+          },
+        ],
+  },
 ];
 
 export function getBlogPost(slug: string) {
